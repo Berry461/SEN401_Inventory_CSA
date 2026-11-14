@@ -1,24 +1,16 @@
 # utils/helpers.py
 # Helper functions for the inventory.
 
+from inventory import Item
 
-def highest_stock_item(item_list):
-    # FIX (corrective): an empty list used to raise IndexError.
+
+def highest_stock_item(item_list: list[Item]) -> Item | None:
     if not item_list:
         return None
-    best = item_list[0]
-    for item in item_list:
-        if item["quantity"] > best["quantity"]:
-            best = item
-    return best
+    return max(item_list, key=lambda item: item.quantity)
 
 
-def lowest_stock_item(item_list):
-    # FIX (corrective): an empty list used to raise IndexError.
+def lowest_stock_item(item_list: list[Item]) -> Item | None:
     if not item_list:
         return None
-    worst = item_list[0]
-    for item in item_list:
-        if item["quantity"] < worst["quantity"]:
-            worst = item
-    return worst
+    return min(item_list, key=lambda item: item.quantity)
