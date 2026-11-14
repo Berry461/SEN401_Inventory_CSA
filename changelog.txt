@@ -1,0 +1,5 @@
+﻿bab0110 | Berry461 | 2026-11-14 | refactor(preventive): constants, docstrings, stock_value property, format_money helper
+11a8c12 | Berry461 | 2026-11-14 | feat(perfective): formatted report table with per-item value and low-stock alerts
+c2ad238 | Berry461 | 2026-11-14 | feat(adaptive): Python 3.12 type hints, validated Item dataclass, low-stock feature
+9eacfa2 | Berry461 | 2026-11-14 | fix(corrective): total stock value now sums all items; handle empty inventory
+e8adc69 | Berry461 | 2026-11-14 | Initial commit: inventory app (inventory, app, helpers)
