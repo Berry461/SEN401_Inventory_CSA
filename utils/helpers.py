@@ -3,6 +3,9 @@
 
 
 def highest_stock_item(item_list):
+    # FIX (corrective): an empty list used to raise IndexError.
+    if not item_list:
+        return None
     best = item_list[0]
     for item in item_list:
         if item["quantity"] > best["quantity"]:
@@ -11,6 +14,9 @@ def highest_stock_item(item_list):
 
 
 def lowest_stock_item(item_list):
+    # FIX (corrective): an empty list used to raise IndexError.
+    if not item_list:
+        return None
     worst = item_list[0]
     for item in item_list:
         if item["quantity"] < worst["quantity"]:

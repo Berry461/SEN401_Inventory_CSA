@@ -15,7 +15,9 @@ def get_items():
 
 
 def total_stock_value(item_list):
+    # FIX (corrective): the old code used "=" instead of "+=", so the total
+    # was overwritten on every loop and only the LAST item was counted.
     total = 0
     for item in item_list:
-        total = item["quantity"] * item["price"]
+        total += item["quantity"] * item["price"]
     return total

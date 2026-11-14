@@ -10,6 +10,10 @@ def main():
 
     print("Inventory Report")
     print("----------------")
+    if not items:
+        print("No items in inventory.")
+        return
+
     for item in items:
         print(item["item_name"], "-", item["quantity"], "units @", item["price"])
 
